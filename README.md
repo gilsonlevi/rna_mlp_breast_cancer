@@ -8,3 +8,9 @@ Foram realizadas anteriormente analises e limpezas da tabela de dados original r
 características que poderiam atrapalhar o desenvolvimento da RNA.
 
 A base de dados está guardado do arquivo repositorio.py
+
+Para rodar esse código deve ser instalado a biblioteca :
+
+´´´ py
+pip install scikit-learn pandas matplotlib ucimlrepo
+´´´
